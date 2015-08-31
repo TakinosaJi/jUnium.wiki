@@ -1,1 +1,1 @@
-Welcome to the jUnium wiki!
+_An introduction to jUnium._
